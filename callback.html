@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Returning to MyHarvestApp</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;line-height:1.5;color:#222}</style>
+</head>
+<body>
+<p>Returning to MyHarvestApp on this computer&hellip;</p>
+<p><small>This page only passes the QuickBooks sign-in result on to the app running on this same computer
+(http://localhost:53682). It stores nothing and sends nothing anywhere else.</small></p>
+<script>
+  // Forward the browser, with the query string Intuit added, to the app listening on this computer.
+  window.location.replace("http://localhost:53682/callback" + window.location.search);
+</script>
+<noscript><p>JavaScript is needed to return to the app. Please enable it and sign in again.</p></noscript>
+</body>
+</html>
